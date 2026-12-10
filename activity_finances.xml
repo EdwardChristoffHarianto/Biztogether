@@ -11,7 +11,7 @@
   android:layout_height="wrap_content" 
   android:background="@color/header_purple" 
   android:padding="16dp" 
-  android:text="Finances & Approvals" 
+  android:text="Finances &amp Approvals" 
   android:textColor="@color/white"
   android:textSize="20sp" 
   android:textStyle="bold"/>
