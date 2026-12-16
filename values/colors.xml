@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_primary">#6C3BAA</color>
+    <color name="purple_dark">#522A85</color>
+    <color name="purple_tint">#F3EEF9</color>
+    <color name="bg_app">#F8F9FC</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="border_subtle">#E6E8F0</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="status_green_text">#0F9D58</color>
+    <color name="status_green_bg">#E8F7F0</color>
+    <color name="status_red_text">#D93025</color>
+    <color name="status_red_bg">#FCECEB</color>
+    <color name="status_amber_text">#D97706</color>
+    <color name="status_amber_bg">#FEF3C7</color>
+    <color name="chart_inventory">#6C3BAA</color>
+    <color name="chart_marketing">#3B82F6</color>
+    <color name="chart_transportation">#F59E0B</color>
+    <color name="chart_packaging">#10B981</color>
+    <color name="chart_others">#9CA3AF</color>
+    <color name="chart_revenue">#6C3BAA</color>
+    <color name="chart_expenses">#EF4444</color>
+    <color name="chart_profit">#10B981</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="primary_purple">@color/purple_primary</color>
+    <color name="header_purple">@color/purple_dark</color>
+    <color name="soft_purple">@color/purple_tint</color>
+    <color name="screen_background">@color/bg_app</color>
+    <color name="border_gray">@color/border_subtle</color>
+    <color name="primary_text">@color/text_primary</color>
+    <color name="secondary_text">@color/text_secondary</color>
+    <color name="green">@color/status_green_text</color>
+    <color name="red">@color/status_red_text</color>
+    <color name="amber">@color/status_amber_text</color>
+</resources>

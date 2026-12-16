@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottomNav"
+    android:layout_width="match_parent"
+    android:layout_height="64dp"
+    android:background="@drawable/bg_bottom_nav"
+    android:elevation="1dp"
+    android:orientation="horizontal"
+    android:weightSum="4">
+
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <View
+            android:id="@+id/navDashboardIndicator"
+            android:layout_width="28dp"
+            android:layout_height="3dp"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="0dp"
+            android:background="@color/purple_primary"
+            android:visibility="invisible" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/navDashboard"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_nav_item"
+            android:backgroundTint="@null"
+            android:drawableTop="@drawable/ic_nav_dashboard"
+            android:drawablePadding="1dp"
+            android:gravity="center"
+            android:minWidth="0dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="5dp"
+            android:stateListAnimator="@null"
+            android:text="Dashboard"
+            android:textAllCaps="false"
+            android:textColor="@color/text_secondary"
+            android:textSize="11sp"
+        />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <View
+            android:id="@+id/navFinancesIndicator"
+            android:layout_width="28dp"
+            android:layout_height="3dp"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="0dp"
+            android:background="@color/purple_primary"
+            android:visibility="invisible" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/navFinances"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_nav_item"
+            android:backgroundTint="@null"
+            android:drawableTop="@drawable/ic_nav_finances"
+            android:drawablePadding="1dp"
+            android:gravity="center"
+            android:minWidth="0dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="5dp"
+            android:stateListAnimator="@null"
+            android:text="Finances"
+            android:textAllCaps="false"
+            android:textColor="@color/text_secondary"
+            android:textSize="11sp"
+        />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <View
+            android:id="@+id/navCapitalIndicator"
+            android:layout_width="28dp"
+            android:layout_height="3dp"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="0dp"
+            android:background="@color/purple_primary"
+            android:visibility="invisible" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/navCapital"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_nav_item"
+            android:backgroundTint="@null"
+            android:drawableTop="@drawable/ic_nav_capital"
+            android:drawablePadding="1dp"
+            android:gravity="center"
+            android:minWidth="0dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="5dp"
+            android:stateListAnimator="@null"
+            android:text="Capital"
+            android:textAllCaps="false"
+            android:textColor="@color/text_secondary"
+            android:textSize="11sp"
+        />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <View
+            android:id="@+id/navTasksIndicator"
+            android:layout_width="28dp"
+            android:layout_height="3dp"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="0dp"
+            android:background="@color/purple_primary"
+            android:visibility="invisible" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/navTasks"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_nav_item"
+            android:backgroundTint="@null"
+            android:drawableTop="@drawable/ic_nav_tasks"
+            android:drawablePadding="1dp"
+            android:gravity="center"
+            android:minWidth="0dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="5dp"
+            android:stateListAnimator="@null"
+            android:text="Tasks"
+            android:textAllCaps="false"
+            android:textColor="@color/text_secondary"
+            android:textSize="11sp"
+        />
+    </FrameLayout>
+</LinearLayout>

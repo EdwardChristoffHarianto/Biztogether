@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_app"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/formHeader"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:background="@color/surface_card"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:drawableStart="@drawable/ic_back"
+        android:drawablePadding="12dp"
+        android:text="Delivery Location"
+        android:textColor="@color/text_primary"
+        android:textSize="19sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:background="@drawable/bg_card_rounded"
+            android:contentDescription="Delivery location"
+            android:padding="64dp"
+            android:src="@drawable/ic_location_pin" />
+
+        <TextView
+            android:id="@+id/coordinatesLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_card_rounded"
+            android:gravity="center"
+            android:padding="16dp"
+            android:text="Location not fetched"
+            android:textColor="@color/text_primary"
+            android:textSize="15sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/fetchLocationButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_btn_primary"
+            android:stateListAnimator="@null"
+            android:text="Fetch Current GPS Location"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:backgroundTint="@null"
+        />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/previewMapsButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_btn_outline"
+            android:stateListAnimator="@null"
+            android:text="Preview in Maps"
+            android:textAllCaps="false"
+            android:textColor="@color/purple_primary"
+            android:backgroundTint="@null"
+        />
+    </LinearLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/confirmLocationButton"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginStart="18dp"
+        android:layout_marginEnd="18dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_btn_primary"
+        android:stateListAnimator="@null"
+        android:text="Confirm Location"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:backgroundTint="@null"
+    />
+</LinearLayout>
